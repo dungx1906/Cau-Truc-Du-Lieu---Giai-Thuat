@@ -6,13 +6,13 @@ Với 4 đơn, điều kiện cũ là i < 3; i nhận 0, 1, 2. Đơn DH1004 ở 
 
 ## 2. Bảng chạy tay lần tra DH0903
 
-| Lượt | i | checked | Đơn đang xét | Ghi chú |
-|---|---|---|---|---|
-| 1 | 1 | 1 | DH0901 | Không khớp, tăng i |
+| Lượt | i | checked | Đơn đang xét | Ghi chú            |
+|------|---|---------|--------------|--------------------|
+| 1    | 1 | 1       | DH0901       | Không khớp, tăng i |
 
-| 2 | 1 | 1 | DH0902 | Đã hủy, continue |
+| 2    | 1 | 1       | DH0902       | Đã hủy, continue   |
 
-| 3 | 1 | 1 | DH0902 | Lặp lại |
+| 3    | 1 | 1       | DH0902       | Lặp lại            |
 
 Vì sao vòng lặp không dừng: Từ lượt 2, i luôn bằng 1 vì continue bỏ qua lệnh tăng i. Điều kiện i < 2 luôn đúng. i và checked trong bảng là giá trị sau mỗi lượt.
 
